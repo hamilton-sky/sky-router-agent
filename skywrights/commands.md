@@ -3,7 +3,7 @@
 Agents read this before they plan or build. `skywrights check` reads the lines that start with a name and a colon.
 
 Test: python -m pytest -q
-Test workflow: ci.yml, evals.yml (agent/, prompts/, knowledge/, evals/)
+Test workflow: ci.yml, evals.yml (agent/, prompts/, knowledge/, evals/, pyproject.toml)
 Test file: python -m pytest -q {file}
 Protected: knowledge/, evals/cases.json, evals/run.py
 Reviewer: claude
