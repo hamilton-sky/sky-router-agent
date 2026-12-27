@@ -13,6 +13,7 @@ pip install -e '.[test]'
 python -m pytest -q
 python evals/run.py
 python -m agent.graph "Fix the typo in the Hebrew label on the search page"
+python -m agent.graph --json "Fix the typo in the Hebrew label on the search page"
 ```
 
 It is also the test repo for Skywrights' evidence checks: `ci.yml` always runs, `evals.yml` only when `agent/`,
