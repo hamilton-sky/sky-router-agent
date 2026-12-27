@@ -17,3 +17,12 @@ python -m agent.graph "Fix the typo in the Hebrew label on the search page"
 
 It is also the test repo for Skywrights' evidence checks: `ci.yml` always runs, `evals.yml` only when `agent/`,
 `prompts/`, `knowledge/` or `evals/` change.
+
+What it prints:
+
+```
+repo: baatra
+kind: quick-fix
+pages: hebrew-text, search-events
+ask: Fix the typo in the Hebrew label on the search page
+```
