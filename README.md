@@ -23,6 +23,6 @@ What it prints:
 ```
 repo: baatra
 kind: quick-fix
-pages: hebrew-text
+pages: hebrew-text, search-events
 ask: Fix the typo in the Hebrew label on the search page
 ```
