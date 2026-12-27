@@ -7,8 +7,8 @@ PROMPT = Path(__file__).resolve().parent.parent / "prompts" / "route.md"
 REPOS = {"baatra": ("listing", "admin", "search", "hebrew", "baatra"), "skywrights": ("check", "plan", "book", "skywrights"),
          "ai-teammate": ("teammate", "dispatch", "runner")}
 KINDS = (
-    ("debug", ("crash", "fails", "error", "broken", "flaky", "stack")),
-    ("research", ("compare", "which", "evaluate", "options", "should we")),
+    ("debug", ("crash", "fails", "error", "broken", "flaky", "stack", "bug", "regression")),
+    ("research", ("compare", "which", "evaluate", "options", "should we", "spike")),
     ("quick-fix", ("typo", "rename", "label", "wording", "color")),
 )
 
