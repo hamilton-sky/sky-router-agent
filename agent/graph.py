@@ -1,5 +1,7 @@
 """Four steps: read the request, look in the knowledge pages, route it, write a brief or ask a question."""
 
+import json
+import sys
 from typing import TypedDict
 
 from langgraph.graph import END, StateGraph
@@ -50,8 +52,17 @@ def run(request, model=None):
     return build(model or FakeModel()).invoke({"request": request})
 
 
-if __name__ == "__main__":
-    import sys
+def main(args):
+    result = run(" ".join(arg for arg in args if arg != "--json"))
+    if "--json" not in args:
+        print(result.get("brief") or result["question"])
+    elif "brief" in result:
+        route = result["route"]
+        brief = {"repo": route["repo"], "kind": route["kind"], "pages": route["pages"], "ask": result["request"]}
+        print(json.dumps(brief))
+    else:
+        print(json.dumps({"question": result["question"]}))
 
-    result = run(" ".join(sys.argv[1:]))
-    print(result.get("brief") or result["question"])
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
