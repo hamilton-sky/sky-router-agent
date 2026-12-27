@@ -36,3 +36,4 @@ def test_spike_is_research():
 
 def test_no_kind_word_is_still_plan_first():
     assert FakeModel().route("add a page", [])["kind"] == "plan-first"
+    assert FakeModel().route("Add a debug page to the admin area", [])["kind"] == "plan-first"
