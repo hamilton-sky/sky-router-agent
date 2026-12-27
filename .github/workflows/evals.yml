@@ -1,0 +1,22 @@
+# The evals gate: a stand-in for an evals system such as GVT. It ends only after the evals ended, and fails when a
+# score is under its floor. Skywrights needs it only when agent/, prompts/ or knowledge/ change (skywrights/commands.md).
+name: Evals
+on:
+  pull_request:
+    branches: [main]
+    paths: ["agent/**", "prompts/**", "knowledge/**", "evals/**"]
+permissions:
+  contents: read
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      # Stands in for waiting on a remote evals server.
+      - run: sleep 60
+      - run: python evals/run.py

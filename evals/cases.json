@@ -1,0 +1,140 @@
+[
+ {
+  "request": "The admin listing page approves an old version",
+  "repo": "baatra",
+  "kind": "plan-first",
+  "pages": [
+   "admin-pages"
+  ]
+ },
+ {
+  "request": "Fix the typo in the Hebrew label on the search page",
+  "repo": "baatra",
+  "kind": "quick-fix",
+  "pages": [
+   "hebrew-text"
+  ]
+ },
+ {
+  "request": "Search results count one event per letter, it is broken",
+  "repo": "baatra",
+  "kind": "debug",
+  "pages": [
+   "search-events"
+  ]
+ },
+ {
+  "request": "Add a moderation queue to the admin area of baatra",
+  "repo": "baatra",
+  "kind": "plan-first",
+  "pages": [
+   "admin-pages"
+  ]
+ },
+ {
+  "request": "The listing test is flaky and fails on timeout",
+  "repo": "baatra",
+  "kind": "debug",
+  "pages": [
+   "flaky-tests"
+  ]
+ },
+ {
+  "request": "Compare options for Hebrew search ranking in baatra",
+  "repo": "baatra",
+  "kind": "research",
+  "pages": [
+   "hebrew-text"
+  ]
+ },
+ {
+  "request": "Rename the label on the admin approve button",
+  "repo": "baatra",
+  "kind": "quick-fix",
+  "pages": [
+   "admin-pages"
+  ]
+ },
+ {
+  "request": "The check crashes with a stack trace on an empty plan",
+  "repo": "skywrights",
+  "kind": "debug",
+  "pages": [
+   "plans-first"
+  ]
+ },
+ {
+  "request": "Add a new book page to skywrights for migrations",
+  "repo": "skywrights",
+  "kind": "plan-first",
+  "pages": []
+ },
+ {
+  "request": "Which test runners should skywrights support, evaluate options",
+  "repo": "skywrights",
+  "kind": "research",
+  "pages": [
+   "flaky-tests"
+  ]
+ },
+ {
+  "request": "Fix the wording of the plan approval note in skywrights",
+  "repo": "skywrights",
+  "kind": "quick-fix",
+  "pages": [
+   "plans-first"
+  ]
+ },
+ {
+  "request": "Skywrights check fails when the runner is slow",
+  "repo": "skywrights",
+  "kind": "debug",
+  "pages": [
+   "teammate-dispatch"
+  ]
+ },
+ {
+  "request": "The teammate dispatch fails with an error",
+  "repo": "ai-teammate",
+  "kind": "debug",
+  "pages": [
+   "teammate-dispatch"
+  ]
+ },
+ {
+  "request": "Let the teammate pick a model per target",
+  "repo": "ai-teammate",
+  "kind": "plan-first",
+  "pages": [
+   "teammate-dispatch"
+  ]
+ },
+ {
+  "request": "Should we run the teammate runner on a bigger machine, compare options",
+  "repo": "ai-teammate",
+  "kind": "research",
+  "pages": [
+   "teammate-dispatch"
+  ]
+ },
+ {
+  "request": "Change the color of the teammate status badge",
+  "repo": "ai-teammate",
+  "kind": "quick-fix",
+  "pages": [
+   "teammate-dispatch"
+  ]
+ },
+ {
+  "request": "Make it faster",
+  "repo": "",
+  "kind": "plan-first",
+  "pages": []
+ },
+ {
+  "request": "Something is broken",
+  "repo": "",
+  "kind": "debug",
+  "pages": []
+ }
+]
