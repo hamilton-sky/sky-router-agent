@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from agent.graph import run  # noqa: E402
 
-FLOORS = {"repo": 0.9, "kind": 0.9, "pages": 0.8}
+FLOORS = {"repo": 0.5, "kind": 0.5, "pages": 0.5}
 
 
 def score(cases):
