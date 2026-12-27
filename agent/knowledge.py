@@ -19,7 +19,7 @@ def words(text):
     return set(re.findall(r"[a-z0-9]+", text.lower()))
 
 
-def relevant(text, folder=FOLDER, most=3):
+def relevant(text, folder=FOLDER, most=4):
     """The pages whose tags appear in the text, the best first."""
     said = words(text)
     scored = [(len(tags & said), name) for name, tags in pages(folder).items() if tags & said]
