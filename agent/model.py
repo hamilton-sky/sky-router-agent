@@ -14,10 +14,16 @@ KINDS = (
 )
 
 
+START = ("bug",)  # these count only at the start of a word, so "debug" isn't "bug"
+
+
+def _said(hint, low):
+    return bool(re.search(rf"\b{hint}", low)) if hint in START else hint in low
+
+
 class FakeModel:
     def route(self, text, pages):
         low = text.lower()
         repo = next((name for name, hints in REPOS.items() if any(hint in low for hint in hints)), "")
-        # A kind word counts only at the start of a word, so "debug" doesn't count as "bug".
-        kind = next((name for name, hints in KINDS if any(re.search(rf"\b{hint}", low) for hint in hints)), "plan-first")
+        kind = next((name for name, hints in KINDS if any(_said(hint, low) for hint in hints)), "plan-first")
         return {"repo": repo, "kind": kind, "pages": pages}
