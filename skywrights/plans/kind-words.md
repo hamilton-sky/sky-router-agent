@@ -17,3 +17,4 @@
 
 ## The way you chose
 Add the words to `KINDS`. Rejected: a second model step, because three words don't need one.
+4. Also a test for "hotfix".
