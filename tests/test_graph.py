@@ -86,3 +86,7 @@ def test_json_inside_a_quoted_request_is_kept_as_text():
 def test_json_works_when_the_output_is_ascii_only():
     ask = 'תקן "baatra"'
     assert json.loads(command("--json", ask, encoding="ascii"))["ask"] == ask
+
+
+def test_no_pages_when_none_are_asked_for():
+    assert knowledge.relevant("admin hebrew search", most=0) == ["admin-pages"]
