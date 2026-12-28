@@ -31,6 +31,11 @@ def test_a_failure_is_debug_even_with_a_feature_word():
     assert FakeModel().route("the plan check crashes", [])["kind"] == "debug"
 
 
+def test_an_outage_is_debug():
+    route = run("Search outage in baatra")["route"]
+    assert route == {"repo": "baatra", "kind": "debug", "pages": ["search-events"]}
+
+
 TYPO = "Fix the typo in the Hebrew label on the search page"
 QUESTION = "Which repo is this for?"
 
