@@ -23,4 +23,4 @@ def relevant(text, folder=FOLDER, most=3):
     """The pages whose tags appear in the text, the best first."""
     said = words(text)
     scored = [(len(tags & said), name) for name, tags in pages(folder).items() if tags & said]
-    return [name for _, name in sorted(scored, key=lambda item: (-item[0], item[1]))[:most]]
+    return [name for _, name in sorted(scored, key=lambda item: item[1])[:most]]
