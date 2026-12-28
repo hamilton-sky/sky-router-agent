@@ -9,7 +9,7 @@ REPOS = {"baatra": ("listing", "admin", "search", "hebrew", "baatra"), "skywrigh
 KINDS = (
     ("debug", ("crash", "fails", "error", "broken", "flaky", "stack")),
     ("research", ("compare", "which", "evaluate", "options", "should we")),
-    ("quick-fix", ("typo", "rename", "label", "wording", "color")),
+    ("quick-fix", ("typo", "rename", "label", "wording", "color", "copy")),
 )
 
 
